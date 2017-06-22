@@ -3,4 +3,5 @@
 2. Scroll as far as you want, wherever you want. Then press the save button.
 
 [[Saving.png|alt=Download link location]]
+
 3. All done! [Now, lets scroll back!](Scrolling)
