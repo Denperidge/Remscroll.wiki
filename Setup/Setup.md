@@ -5,4 +5,4 @@ You can install Remscroll in a few easy steps:
 3. Rightclick and press "Extract"
 4. In Google Chrome, navigate to chrome://extensions/ or [click here](chrome://extensions/)
 5. Drag and drop the extracted Remscroll folder unto the page
-6. Done! Now, [let's start using Remscroll!](../Using/Saving.md)
+6. Done! Now, [let's start using Remscroll!](../Saving.md)

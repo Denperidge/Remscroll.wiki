@@ -1,4 +1,4 @@
-Have you followed [the tutorial](../Using/LoadMore/Load more.md) but there's still a bug?
+Have you followed [the tutorial](../Load-more.md) but there's still a bug?
 
 * The settings didn't save
 Are you sure you're on exactly the same page? `https://website.com/index.html` is not the same as `https://website.com/index.html?value=remscroll`
