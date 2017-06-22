@@ -5,7 +5,7 @@
 [[Textbox.png|alt=Screenshot Remscroll textbox]]
 3. Press scroll again.
 
-[[../Scrolling/Scrolling.png|alt=Screenshot scrolling button]]
+[[Scrolling.png|alt=Screenshot scrolling button]]
 
 4. All done!
 
