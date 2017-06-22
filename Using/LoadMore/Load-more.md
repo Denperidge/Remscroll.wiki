@@ -1,4 +1,4 @@
-[Have you tried scrolling](../Scrolling.md), but you're on a website where you have to press a button to keep scrolling? This can be fixed easily!
+[Have you tried scrolling](Scrolling), but you're on a website where you have to press a button to keep scrolling? This can be fixed easily!
 
 1. Look at the button that you have to press to load more content
 2. Write down the text on the button into the Remscroll textbox
@@ -7,4 +7,4 @@
 [[../Scrolling/Scrolling.png|alt=Screenshot scrolling button]]
 4. All done!
 
-Any more issues? Look at [the Troubleshooting page](../Troubleshooting.md)
+Any more issues? Look at [the Troubleshooting page](Troubleshooting)
