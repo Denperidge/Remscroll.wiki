@@ -4,7 +4,9 @@
 2. Write down the text on the button into the Remscroll textbox
 [[Textbox.png|alt=Screenshot Remscroll textbox]]
 3. Press scroll again.
+
 [[../Scrolling/Scrolling.png|alt=Screenshot scrolling button]]
+
 4. All done!
 
 Any more issues? Look at [the Troubleshooting page](Troubleshooting)
